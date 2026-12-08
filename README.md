@@ -1,6 +1,5 @@
 # Claude-for-manufacturing
 
-```markdown
 # CNC Machine Shop Quoting Demo — Claude for Manufacturing
 
 A complete, ready-to-run sample dataset and prompt workflow for testing Anthropic's **Claude for Manufacturing** plugin (`customer-inquiry-intake` and `quote-build` skills). 
@@ -19,8 +18,6 @@ cnc-quoting-demo/
 ├── 04_shop_rates_and_utilities.csv   # 3-axis/5-axis machine rates, kW power draw & burdened labor
 ├── 05_historical_similar_jobs.csv    # Closed job actuals (setup hrs, cycle times, scrap %) for benchmarking
 └── README.md                         # Setup and execution guide
-
-```
 
 ### Embedded Shop-Floor Validation Scenarios
 
