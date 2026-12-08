@@ -1,0 +1,4 @@
+job_id,part_number,material,complexity,qty_produced,setup_hrs_actual,cycle_hrs_per_pc_actual,scrap_rate_pct,quoted_unit_price_usd,actual_unit_cost_usd,notes
+JOB-2025-1104,AF-HM-390,6061-T6 Aluminum,5-Axis Manifold (4-Port),30,4.0,0.68,3.3,189.00,142.50,"Similar size; lost 1 part during initial 5-axis chamfer prove-out"
+JOB-2026-0219,AF-HM-390,6061-T6 Aluminum,5-Axis Manifold (4-Port),100,3.2,0.62,1.0,154.00,114.20,"Repeat order; cycle time improved after optimizing toolpath"
+JOB-2026-0412,VF-BLK-118,6061-T6 Aluminum,5-Axis Valve Block (6-Port),50,4.5,0.85,2.0,225.00,168.00,"Required bore masking before Type II anodize ($2.50/pc extra)"

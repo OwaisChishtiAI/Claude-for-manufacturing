@@ -1,0 +1,24 @@
+ENGINEERING DRAWING / CAD METADATA EXTRACT
+Part Number: AF-HM-402 | Revision: C | Title: 4-Port Hydraulic Manifold Block
+Source CAD File: AF-HM-402_RevC.step (Exported from Autodesk Fusion)
+
+1. BOUNDING BOX & STOCK REQUIREMENTS
+- Finished Dimensions: 150.0 mm (L) x 100.0 mm (W) x 60.0 mm (H)
+- Finished Part Mass: 2.18 kg (Material: Aluminum 6061-T6)
+- Recommended Raw Cut Stock: 155 mm x 105 mm x 65 mm (+5mm allowance per axis)
+
+2. FEATURE & TOLERANCE SUMMARY (GD&T)
+- General Linear Tolerance: ±0.10 mm | Angular: ±0.5°
+- Datum A (Bottom Face): Flatness within 0.02 mm, Ra 1.6 µm finish
+- Pocket 1 (Main Valve Cavity): 45.00 mm +0.02/-0.00 mm bore, depth 32.0 mm, Ra 0.8 µm
+- Threaded Ports (4x): SAE-8 (3/4"-16 UNF-2B) O-Ring Boss ports with spotface Ø28.0 mm
+- Port B Modification (Rev C): 1.5 mm x 45° chamfer on inner gallery intersection (requires 5-axis indexing or angle head)
+- Through Holes (6x): Ø8.5 mm mounting holes, position tolerance ⌀0.05 mm to Datum A-B-C
+- Edge Break: All sharp edges 0.3 mm - 0.5 mm deburr
+
+3. BILL OF MATERIALS (BOM) - PURCHASED COMPONENTS PER UNIT
+- Item 1: Parker 8-F5OX-S SAE-8 Hollow Hex Plug (Carbon Steel, Zinc-Nickel) - Qty: 4 per assembly
+- Item 2: Viton O-Ring 90 Durometer (AS568-908) - Qty: 4 per assembly
+
+4. MISSING / AMBIGUOUS CALLOUTS (Intentional test for Claude's gap-check)
+- Drawing notes "Anodize Clear Type II" but does NOT specify whether critical bore Pocket 1 (45.00 +0.02/-0.00 mm) requires masking prior to anodizing.

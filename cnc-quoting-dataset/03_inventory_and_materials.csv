@@ -1,0 +1,8 @@
+item_sku,category,description,unit_of_measure,unit_cost_usd,qty_on_hand,qty_reserved,vendor_name,restock_lead_time_days,notes
+MAT-AL6061-65,Raw Material,"6061-T6 Aluminum Bar 105mm x 65mm (cut to 155mm)",piece,28.50,40,10,Midwest Metals Inc,5,"Includes MTR cert; 30 pcs net available now"
+HW-SAE8-PLUG,Hardware,"Parker 8-F5OX-S SAE-8 Hollow Hex Plug",each,1.85,500,120,Fastenal Industrial,2,"380 net available (covers up to 95 assemblies)"
+HW-ORING-908,Hardware,"Viton O-Ring AS568-908 (90 Durometer)",each,0.42,1200,0,McMaster-Carr,1,"In stock"
+TOOL-EM-12MM,Tooling,"12mm 3-Flute Carbide Endmill (AlTiN)",each,42.00,14,2,Harvey Tool,3,"Amortize 1 tool per 50 parts"
+TOOL-SAE8-FORM,Tooling,"3/4-16 UNF SAE O-Ring Port Form Tool",each,165.00,2,0,Kennametal,7,"Amortize 1 tool per 150 parts"
+OSP-ANODIZE-II,Outside Service,"Clear Type II Anodize (MIL-A-8625) - Lot Charge / Piece",each,6.75,0,0,Precision Anodizing Co,7,"Minimum lot charge $175 if under 26 pcs; masking adds $2.50/pc"
+PKG-FOAM-CELL,Packaging,"Custom Die-Cut Anti-Static Foam Partition Box",each,3.10,200,0,Uline,2,"In stock"

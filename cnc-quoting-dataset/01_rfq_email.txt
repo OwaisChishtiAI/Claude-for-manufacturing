@@ -1,0 +1,21 @@
+Subject: RFQ #2026-884 - CNC Machined Hydraulic Manifold Block (Qty 25 & 100)
+From: Sarah Jenkins <s.jenkins@apexfluidics.com>
+Date: December 2, 2026
+
+Hi Estimating Team,
+
+Please provide a formal quotation for machining the attached Hydraulic Manifold Block (Part No: AF-HM-402, Rev C).
+
+Requirements:
+- Material: 6061-T6 Aluminum (must include domestic Mill Test Reports / MTRs)
+- Quantities: Please quote tiers for 25 pcs and 100 pcs
+- Surface Finish: Clear Type II Anodize (MIL-A-8625) - outside processing okay
+- Hardware: Press-fit and install 4x SAE O-Ring Boss plugs per assembly prior to shipping
+- Target Delivery: 4 weeks ARO
+- Packaging: Individual foam-lined cells to prevent cosmetic dings
+
+Note: Drawing rev C added a 45-degree chamfer on port B, make sure your cycle time accounts for it. Let us know if any callouts are unclear.
+
+Best regards,
+Sarah Jenkins
+Senior Buyer, Apex Fluidics

@@ -1,0 +1,8 @@
+cost_center_id,resource_name,category,hourly_rate_usd,electricity_kw_avg,utility_cost_per_hr_usd,burdened_operator_rate_usd,operator_allocation_ratio,notes
+MC-VMC-3AX,Haas VF-4SS (3-Axis VMC),Machine,85.00,14.5,2.61,48.00,0.50,"1 operator runs 2 machines during production run; 1.0 during setup"
+MC-5AX-MILL,DMG MORI DMU 50 (5-Axis),Machine,135.00,22.0,3.96,55.00,0.50,"Required for Rev C 45-deg internal port chamfer & multi-face ops"
+MC-SAW-AUTO,Hyd-Mech S-20A Band Saw,Machine,35.00,4.0,0.72,38.00,0.25,"Raw bar cut-off; 0.08 hrs per blank"
+DEPT-SETUP,CNC Setup & First-Article Prove-Out,Labor,65.00,0.0,0.00,65.00,1.00,"Standard 5-axis setup: 3.5 hrs; CMM First Article Inspection: 1.5 hrs"
+DEPT-DEBURR,"Manual Deburr, Plug Assembly & Leak Test",Labor,42.00,1.2,0.22,42.00,1.00,"0.15 hrs/pc deburr + 0.10 hrs/pc O-ring & SAE plug installation"
+DEPT-QC-CMM,Zeiss Contura CMM Inspection,Quality,75.00,2.5,0.45,58.00,1.00,"100% bore check on Pocket 1 (0.05 hrs/pc) + First Article"
+OVERHEAD-SG&A,Shop Floor Consumables & Coolant,Overhead,4.50,0.0,0.00,0.00,0.00,"Applied per machine spindle hour ($4.50/spindle hr)"
